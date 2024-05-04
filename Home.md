@@ -1,8 +1,8 @@
 ## 19CB0XH - BUILDING MICROSERVICES USING GO
 
-### 1) Environment Setup
+  # Environment Setup
   
-* Docker Installation
+### 1) Docker Installation
 
 Step 1:
 
@@ -22,15 +22,111 @@ A Restart is required after the installation process, This restart is not harmfu
 
 ![2](https://github.com/TENET-MK/7376211CS216-GoLang-1Credit/assets/115718903/efd86fc3-41ea-4158-a72f-6ff2ee11393e)
 
+ 
+Step 3:
 
 > Sign up for Docker
+
+Use Your Google account to sign up for Docker  
 
 
 <img width="960" alt="3" src="https://github.com/TENET-MK/7376211CS216-GoLang-1Credit/assets/115718903/0ff18365-340a-4688-8ba6-c881b596d45e">
 
-Use Your Google account to sign up to Docker and your paved your way inside the Docker  
+Docker is successfully installed in your Computer 
  
 
-* Postman Installation
-* Installing VS Code Extension 
-* Checking GO version 
+***
+
+### 2) Postman Installation
+
+Step 1:
+
+> Downloading Postman 
+
+Postman Download Link: https://www.postman.com/downloads/
+
+Step 2:
+
+> Postman Installation 
+
+After installing Postman Signup with your Google account we're Good to go
+
+
+<img width="960" alt="8" src="https://github.com/TENET-MK/7376211CS216-GoLang-1Credit/assets/115718903/e58ce40e-8db8-49f9-88b1-be92e471e7e0">
+
+
+
+
+### 3) Postman Installation error
+
+I would recommend to Reinstall the software in case of getting errors while installation also Look into your Ram space and OS Updates for a Error free environment 
+
+![err](https://github.com/TENET-MK/7376211CS216-GoLang-1Credit/assets/115718903/b41d0aef-0b9d-4ecd-a4ed-be53da06413e)
+
+
+
+
+***
+
+
+### 4) Installing GO Extension 
+
+Step 1 : 
+
+> Check If the VS Code is installed in your System 
+
+You can download VS Code By navigating to this URL: https://code.visualstudio.com/download
+
+
+Step 2 : 
+
+> Open VS Code and Click the Extensions icon highlighted in the Below Image 
+
+
+<img width="960" alt="5" src="https://github.com/TENET-MK/7376211CS216-GoLang-1Credit/assets/115718903/07217c32-f15e-456c-ba51-7f4288c6f86a">
+
+Step 3 :
+ 
+> Search "GO" 
+
+
+<img width="683" alt="6" src="https://github.com/TENET-MK/7376211CS216-GoLang-1Credit/assets/115718903/f07e58fd-b818-40a8-ab2e-5c884c758d78">
+
+Step 4 : 
+
+> Install The GO Extension 
+
+
+<img width="960" alt="7" src="https://github.com/TENET-MK/7376211CS216-GoLang-1Credit/assets/115718903/1da2839e-26e0-479f-9081-f12506e5837e">
+
+
+ We have installed the go extension and are good to go with it
+
+
+
+***
+
+
+### 5) Installing Golang 
+
+> Download and Install Golang 
+
+Golang Download URL: https://go.dev/dl/
+
+![9](https://github.com/TENET-MK/7376211CS216-GoLang-1Credit/assets/115718903/5dc19c79-44ac-46ee-936c-461bf329d265)
+
+Complete the installation process 
+
+***
+
+### 6) Checking the GO version 
+
+After Installing Golang You may check the version of the Software by typing "go version" in your CMD
+
+<img width="561" alt="4" src="https://github.com/TENET-MK/7376211CS216-GoLang-1Credit/assets/115718903/930719e9-0de3-494d-9232-87ef316ab7bf">
+
+
+***
+
+
+ 
