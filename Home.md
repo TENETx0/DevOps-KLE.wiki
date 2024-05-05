@@ -1,6 +1,6 @@
-## 19CB0XH - BUILDING MICROSERVICES USING GO
+## 19CB0XH - BUILDING MICROSERVICES USING GO DAY 1
 
-  # Environment Setup
+  # Environment Setup 
   
 ### 1) Docker Installation
 
@@ -128,7 +128,84 @@ After Installing Golang You may check the version of the Software by typing "go 
 
 ***
 
+## 19CB0XH - BUILDING MICROSERVICES USING GO DAY 2
+
+  
+### 1) Starting HTTP Server :
+
+Step 1: Sample Code for starting an HTTP server 
+
+`package main
+import (
+	"fmt"
+	"log"
+	"net/http"
+)
+func main() {
+	http.HandleFunc("/", func(w http.ResponseWriter, r *http.Request) {
+		switch r.URL.Path {
+		case "/hello":
+			fmt.Fprintf(w, "Hello, World!")
+		case "/name":
+			fmt.Fprintf(w, "TENET")
+		case "/RegNumber":
+			fmt.Fprintf(w, "7376211CS216")
+		case "/Department":
+			fmt.Fprintf(w, "Computer Science and Engineering")
+		case "/Color":
+			fmt.Fprintf(w, "Black")
+		default:
+			http.NotFound(w, r)
+		}
+	})
+
+	fmt.Printf("Server running (port=8080), route: http://localhost:8080/hello\n")
+	if err := http.ListenAndServe(":8080", nil); err != nil {
+		log.Fatal(err)
+	}}`
 
 
+<img width="960" alt="localhost" src="https://github.com/TENET-MK/7376211CS216-GoLang-1Credit/assets/115718903/6b78bf98-1aa6-4ce8-a89e-416257fef0d3">
 
+You can see the Localhost Working successfully!
+
+***
+
+### 2) Working with Postman :
+
+> You can past the link and look over the HTTP server you've Hosted
  
+<img width="960" alt="POST" src="https://github.com/TENET-MK/7376211CS216-GoLang-1Credit/assets/115718903/872b1bb7-5871-48d1-a446-1e7acda78ed9">
+
+***
+
+### 3) Working with Docker :
+
+> Use Terminal/CMD for executing these commands 
+
+1)docker pull nginx
+2)docker run -idt nginx
+3)docker ps 
+
+
+<img width="960" alt="docs cmd" src="https://github.com/TENET-MK/7376211CS216-GoLang-1Credit/assets/115718903/1b0ba1db-ce47-4c4c-91ad-19f3acd773aa">
+
+
+> Create a file named "Dockerfile" and paste this code
+
+`` # Create build stage based on buster image
+FROM golang:1.16-buster AS builder
+# Create working directory under /app
+WORKDIR /app
+# Copy over all go config (go.mod, go.sum etc.)
+COPY go.* ./
+# Install any required modules
+RUN go mod download
+# Copy over Go source code
+COPY *.go ./
+# Run the Go build and output binary under hello_go_http
+RUN go build -o /hello_go_http
+# Make sure to expose the port the HTTP server is using
+EXPOSE 8080
+# Run the app binary when we run the container
+ENTRYPOINT ["/hello_go_http"] `
