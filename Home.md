@@ -209,3 +209,11 @@ RUN go build -o /hello_go_http
 EXPOSE 8080
 # Run the app binary when we run the container
 ENTRYPOINT ["/hello_go_http"] `
+
+> After finishing up with Docker, Open Docker desktop Run this code - docker build. -t tenet00/7376211cs216
+
+ 
+<img width="960" alt="dockerrr" src="https://github.com/TENET-MK/7376211CS216-GoLang-1Credit/assets/115718903/59a631a6-9fa2-4844-ba52-83d4d709c8ae">
+
+You can See the image that has Uploaded  in the Docker
+
