@@ -8,7 +8,7 @@ Step 1:
 
 > Download Docker From the Official Website
 
-Download link: https://docs.docker.com/desktop/install/windows-install/ 
+Download link: [Docker Download](https://docs.docker.com/desktop/install/windows-install/ )
 
 <img width="936" alt="1" src="https://github.com/TENET-MK/7376211CS216-GoLang-1Credit/assets/115718903/095276d9-57b9-4992-b569-f3b3d61ab953">
 
@@ -43,7 +43,7 @@ Step 1:
 
 > Downloading Postman 
 
-Postman Download Link: https://www.postman.com/downloads/
+Postman Download Link: [Postman Download](https://www.postman.com/downloads/)
 
 Step 2:
 
@@ -75,7 +75,7 @@ Step 1 :
 
 > Check If the VS Code is installed in your System 
 
-You can download VS Code By navigating to this URL: https://code.visualstudio.com/download
+You can download VS Code By navigating to this URL: [Download VS Code](https://code.visualstudio.com/download)
 
 
 Step 2 : 
@@ -111,7 +111,7 @@ Step 4 :
 
 > Download and Install Golang 
 
-Golang Download URL: https://go.dev/dl/
+Golang Download URL: [Download GO](https://go.dev/dl/)
 
 ![9](https://github.com/TENET-MK/7376211CS216-GoLang-1Credit/assets/115718903/5dc19c79-44ac-46ee-936c-461bf329d265)
 
@@ -133,10 +133,14 @@ After Installing Golang You may check the version of the Software by typing "go 
   
 ### 1) Starting HTTP Server :
 
-Step 1: Sample Code for starting an HTTP server 
+Step 1: Create a new Directory and 
 
-`package main
-import (
+Step 2: Create a new file and Name it as "**Main.go**"
+
+Step 3 :  Paste the code into the **Main.go**
+
+```package main
+import (### 
 	"fmt"
 	"log"
 	"net/http"
@@ -162,8 +166,18 @@ func main() {
 	fmt.Printf("Server running (port=8080), route: http://localhost:8080/hello\n")
 	if err := http.ListenAndServe(":8080", nil); err != nil {
 		log.Fatal(err)
-	}}`
+	}}
+```
 
+
+Step 4: Create a Go. Mod file 
+
+
+<img width="960" alt="go mod file" src="https://github.com/TENET-MK/7376211CS216-GoLang-1Credit/assets/115718903/b3efbe59-94f5-49c4-ae62-ec9714025c35">
+
+Step 5:
+
+> Enter the "**go run main.go**" command to start the Local Host
 
 <img width="960" alt="localhost" src="https://github.com/TENET-MK/7376211CS216-GoLang-1Credit/assets/115718903/6b78bf98-1aa6-4ce8-a89e-416257fef0d3">
 
@@ -173,7 +187,7 @@ You can see the Localhost Working successfully!
 
 ### 2) Working with Postman :
 
-> You can past the link and look over the HTTP server you've Hosted
+> You can past the link of the localhost and look over the HTTP server you've Hosted
  
 <img width="960" alt="POST" src="https://github.com/TENET-MK/7376211CS216-GoLang-1Credit/assets/115718903/872b1bb7-5871-48d1-a446-1e7acda78ed9">
 
@@ -191,9 +205,9 @@ You can see the Localhost Working successfully!
 <img width="960" alt="docs cmd" src="https://github.com/TENET-MK/7376211CS216-GoLang-1Credit/assets/115718903/1b0ba1db-ce47-4c4c-91ad-19f3acd773aa">
 
 
-> Create a file named "Dockerfile" and paste this code
-
-`` # Create build stage based on buster image
+> Create a file named "Dockerfile" in the Directory that you've been created and paste the code below
+```
+# Create build stage based on buster image
 FROM golang:1.16-buster AS builder
 # Create working directory under /app
 WORKDIR /app
@@ -208,12 +222,64 @@ RUN go build -o /hello_go_http
 # Make sure to expose the port the HTTP server is using
 EXPOSE 8080
 # Run the app binary when we run the container
-ENTRYPOINT ["/hello_go_http"] `
+ENTRYPOINT ["/hello_go_http"] 
+```
 
-> After finishing up with Docker, Open Docker desktop Run this code - docker build. -t tenet00/7376211cs216
+> After finishing up with Docker, Open the Docker desktop and Run before executing the code  
+
+> docker build. -t Docker_Username/filename
+
+
+ 
+<img width="960" alt="old doc" src="https://github.com/TENET-MK/7376211CS216-GoLang-1Credit/assets/115718903/65588705-1446-4a36-b021-1df9445df7ad">
+
+
+
+> If you get any error Regarding the Version please go to the Go.mod file and Update the specific version required  
 
  
 <img width="960" alt="dockerrr" src="https://github.com/TENET-MK/7376211CS216-GoLang-1Credit/assets/115718903/59a631a6-9fa2-4844-ba52-83d4d709c8ae">
 
-You can See the image that has Uploaded  in the Docker
+You can see the image that has been Uploaded  in the Docker but there is a notable thing visible, It's the space occupied by the file to optimize this follow the Next Steps for the further dive 
+
+> Rename the current Docker file as **Dockerfile-old**
+
+> Create a New docker file as **Dockerfile** 
+
+> Paste the Following code in the Dockefile which you've Created 
+
+``` 
+
+FROM golang:1.16-buster AS builder
+
+WORKDIR /app
+
+COPY go.* ./
+
+RUN go mod download
+
+COPY *.go ./
+
+RUN go build -o /hello_go_http
+# Create a new release build stage
+FROM gcr.io/distroless/base-debian10
+
+# Set the working directory to the root directory path
+WORKDIR /
+
+# Copy over the binary built from the previous stage
+COPY --from=builder /hello_go_http /hello_go_http
+
+EXPOSE 8080
+
+ENTRYPOINT ["/hello_go_http"]
+
+```
+
+>Then Run this command - docker build . -t Docker_username/filename-multistage
+
+<img width="960" alt="multi " src="https://github.com/TENET-MK/7376211CS216-GoLang-1Credit/assets/115718903/46293e7f-f0ae-4fde-bc5d-147d515605c3">
+
+
+Now you can see it has a reasonable space and we're good to go
 
