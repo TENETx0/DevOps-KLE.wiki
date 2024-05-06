@@ -131,7 +131,7 @@ After Installing Golang You may check the version of the Software by typing "go 
 ## 19CB0XH - BUILDING MICROSERVICES USING GO DAY 2
 
   
-### 1) Starting HTTP Server :
+### 1) Starting HTTP Server 
 
 Step 1: Create a new Directory and 
 
@@ -185,7 +185,7 @@ You can see the Localhost Working successfully!
 
 ***
 
-### 2) Working with Postman :
+### 2) Working with Postman 
 
 > You can past the link of the localhost and look over the HTTP server you've Hosted
  
@@ -193,7 +193,7 @@ You can see the Localhost Working successfully!
 
 ***
 
-### 3) Working with Docker :
+### 3) Working with Docker 
 
 > Use Terminal/CMD for executing these commands 
 
