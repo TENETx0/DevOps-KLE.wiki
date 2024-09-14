@@ -1,1 +1,2 @@
-,
+**# ENVIRONMENTAL SETUP:**
+1. Install GIT using this Link:[https://github.com/git-for-windows/git/releases/download/v2.46.0.windows.1/PortableGit-2.46.0-64-bit.7z.exe](Download GIT)
