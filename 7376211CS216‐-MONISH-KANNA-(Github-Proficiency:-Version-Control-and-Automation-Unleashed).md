@@ -18,7 +18,8 @@
 
 <img width="425" alt="snip_3" src="https://github.com/user-attachments/assets/e42a5cc6-8a51-4ee7-9595-477eb9050b92">
 
-> Creating a sample ".txt" File to push in Git
+> 4. To create a sample ".txt" File and to push in Git, Follow the steps given below
+
 * git init
 * Create a todo.txt file
 * git add todo.txt
