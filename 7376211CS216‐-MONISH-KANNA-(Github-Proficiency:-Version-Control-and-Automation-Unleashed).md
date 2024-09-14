@@ -1,5 +1,16 @@
 **# ENVIRONMENTAL SETUP:**
 > 1. Install GIT using this Link:
 [Download GIT](https://github.com/git-for-windows/git/releases/download/v2.46.0.windows.1/PortableGit-2.46.0-64-bit.7z.exe)
+
+
 > 2. Check the version of GIT using this Command: git version 
 <img width="274" alt="snip_2" src="https://github.com/user-attachments/assets/2e352007-28c8-4d1e-b4ab-fc1dc40beb33">
+
+
+> 3. Configure GIT using these Commands:
+* git config --list
+* git config --global user.name "My github username"
+* git config --global user.email "My github Email"
+
+
+<img width="425" alt="snip_3" src="https://github.com/user-attachments/assets/e42a5cc6-8a51-4ee7-9595-477eb9050b92">
