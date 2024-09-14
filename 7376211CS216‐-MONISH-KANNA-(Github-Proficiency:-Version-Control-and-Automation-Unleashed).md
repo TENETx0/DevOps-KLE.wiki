@@ -10,6 +10,7 @@
 # HANDS ON:
 
 > 3. Configure GIT using these Commands:
+
 ` git config --list`
 ` git config --global user.name "My github username"`
 ` git config --global user.email "My github Email"`
