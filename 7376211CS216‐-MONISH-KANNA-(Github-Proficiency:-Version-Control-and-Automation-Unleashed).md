@@ -17,3 +17,14 @@
 
 
 <img width="425" alt="snip_3" src="https://github.com/user-attachments/assets/e42a5cc6-8a51-4ee7-9595-477eb9050b92">
+
+> Creating a sample ".txt" File to push in Git
+* git init
+* Create a todo.txt file
+* git add todo.txt
+* git commit -m "First Commit"
+* git status
+
+<img width="577" alt="snip_4" src="https://github.com/user-attachments/assets/15d10bd4-3559-401a-85a7-7fbfda385f4f">
+
+
