@@ -153,9 +153,9 @@ func main() {
 		case "/name":
 			fmt.Fprintf(w, "TENET")
 		case "/RegNumber":
-			fmt.Fprintf(w, "7376211CS216")
+			fmt.Fprintf(w, "Cat")
 		case "/Department":
-			fmt.Fprintf(w, "Computer Science and Engineering")
+			fmt.Fprintf(w, "Chess")
 		case "/Color":
 			fmt.Fprintf(w, "Black")
 		default:
